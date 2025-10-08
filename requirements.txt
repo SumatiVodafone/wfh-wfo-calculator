@@ -1,0 +1,11 @@
+streamlit==1.18
+pandas
+altair
+click
+gitpython
+packaging
+pydeck
+requests
+tenacity
+toml
+cachetools
