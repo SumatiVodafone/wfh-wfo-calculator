@@ -1,14 +1,15 @@
 streamlit==1.18
 pandas
+numpy
+altair==4.2.2
 blinker
 watchdog
 pillow
 tornado
 validators
-protobuf
+protobuf==3.20.3
 typing_extensions
 cachetools
-altair
 click
 gitpython
 packaging
