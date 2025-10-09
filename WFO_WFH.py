@@ -5,7 +5,7 @@ import calendar
 import math
 
 # --- Page config ---
-st.set_page_config(page_title="WFH/WFO Calculator", page_icon="🏠", layout="wide")
+st.set_page_config(page_title="WFH/WFO Calculator", page_icon="🏠", layout="centered")
 
 # --- Custom CSS for pastel theme ---
 st.markdown("""
@@ -102,3 +102,4 @@ st.success(
     f"✅ For {calendar.month_name[month]} {year}, you need to go to office **{total_office_days} days** "
     f"and can WFH for **{total_wfh_days} days.**"
 )
+
