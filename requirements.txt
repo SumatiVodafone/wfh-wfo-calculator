@@ -1,5 +1,13 @@
 streamlit==1.18
 pandas
+blinker
+watchdog
+pillow
+tornado
+validators
+protobuf
+typing_extensions
+cachetools
 altair
 click
 gitpython
@@ -8,4 +16,3 @@ pydeck
 requests
 tenacity
 toml
-cachetools
